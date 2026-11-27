@@ -1,0 +1,9 @@
+start - Open the main menu
+translate - Translate a single text
+session - Start a live two-way session
+modecard - Start word-card mode
+quick - Set the quick-translate target language
+models - View or change the AI model
+quit - End the active session or word-card mode
+help - Command reference
+contact - Contact and support
