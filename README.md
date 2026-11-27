@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/License-GPL--3.0-green)
-![Tests](https://img.shields.io/badge/tests-offline%20smoke%20suite-brightgreen)
+[![Tests](https://github.com/joovyhan/translator-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/joovyhan/translator-ai/actions)
 
 A Telegram translation bot built on any OpenAI-compatible AI endpoint.
 It translates between **any language pair, in both directions**, runs live
@@ -71,7 +71,7 @@ Every command also works through the menu buttons, and `/session` or
 Requirements: Python 3.10+.
 
 ```bash
-git clone <your-repo-url> translator-ai
+git clone https://github.com/joovyhan/translator-ai.git
 cd translator-ai
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
