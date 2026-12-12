@@ -7,3 +7,4 @@ models - View or change the AI model
 quit - End the active session or word-card mode
 help - Command reference
 contact - Contact and support
+Udah Edit Nih
